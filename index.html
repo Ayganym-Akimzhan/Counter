@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Self Study </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="part1">
+      <h1 id="myh1">HELLO</h1>
+      <label>username: </label>
+      <input id="text" />
+      <button id="mybutton">Submit</button>
+    </div>
+    <hr class="hr" />
+    <div class="part2">
+      <h1 id="h1">Enter the radius of circle here:</h1>
+      <label> radius:</label>
+      <input id="text2" />
+      <button id="but2">Submit</button>
+      <h2 id="text3"></h2>
+    </div>
+    <hr class="hr" />
+
+    <div class="part3">
+      <label id="counter" style="font-family: sans-serif">0</label>
+      <div class="buttons">
+        <button id="decrease" class="btn-">-</button>
+        <button id="reset" class="btnagain">
+          <img class="again" src="Без названия (1).png" />
+        </button>
+        <button id="increase" class="btnplus">+</button>
+      </div>
+    </div>
+    <hr class="hr" />
+
+    <div class="part4">
+      <button id="button4" class="buttonn">Create password</button>
+      <br /><br />
+      <div class="labels">
+        <label id="label1" class="randomnum"> </label>
+        <label id="label2" class="randomnum"> </label>
+        <label id="label3" class="randomnum"> </label>
+        <label id="label4" class="randomnum"> </label>
+        <label id="label5" class="randomnum"> </label>
+        <label id="label6" class="randomnum"> </label>
+      </div>
+    </div>
+    <hr class="hr" />
+
+    <div class="part5">
+      <label>Enter your age:</label>
+      <input type="text " id="ageInput" class="ageinput" />
+      <button id="ageButton" class="submit">Submit</button>
+      <p id="ageResult" style="font-size: 20px; font-family: sans-serif"></p>
+    </div>
+    <hr class="hr" />
+    <div class="part6">
+      <input type="checkbox" id="mycheckbox" />
+      <label for="mycheckbox "> Accept all cookies ! 🍪</label>
+      <br /><br />
+      <div class="radios">
+        <div class="div">
+          <input type="radio" id="visabtn" name="card" />
+          <label for="visabtn">Visa</label>
+        </div>
+        <div class="div">
+          <input type="radio" id="kaspibtn" name="card" />
+
+          <label for="kaspibtn">Kaspi bank</label>
+        </div>
+        <div class="div">
+          <input type="radio" id="halykbtn" name="card" />
+          <label for="halykbtn"> Halyk Bank</label>
+        </div>
+        <button id="subButton" class="submit">Submit</button>
+        <div class="result">
+          <p id="subResult"></p>
+          <p id="paymentResult"></p>
+        </div>
+      </div>
+    </div>
+    <hr class="hr" />
+
+    <div class="part7">
+      <label> How much is the temperature today? </label>
+      <input type="text" id="inputTemp" class="wea" />
+      <button id="btnWeather" class="weat">Press</button>
+      <h3 id="weatherH3"></h3>
+    </div>
+    <hr class="hr" />
+
+    <button class="login" id="loginBut">Log in</button>
+    <h2 id="logH3" style="font-family: sans-serif"></h2>
+    <hr class="hr" />
+
+    <div class="part8">
+      <button class="guess_button" id="guessButton">Play game</button>
+      <h3 id="guessH3" style="font-family: sans-serif"></h3>
+    </div>
+    <hr class="hr" />
+
+    <div class="part9">
+      <form>
+        <h1 class="h1_temp">Temperature conversation</h1>
+        <input type="number" id="textbox" value="0" class="zero" />
+        <hr />
+        <input type="radio" id="toFahrengeit" name="unit" />
+
+        <label for="toFahrengeit" class="a"> Celsius --> Fahrenheit </label>
+        <br /><br />
+        <input type="radio" id="toCelsius" name="unit" />
+
+        <label for="toCelsius" class="a"> Fahrenheit --> Celsius </label>
+        <br /><br />
+        <button type="button" id="BUTTON" onclick="convert()">Submit</button>
+        <h3 id="result"></h3>
+      </form>
+    </div>
+    <hr class="hr" />
+
+    <div class="part10">
+      <h1>Dice roller</h1>
+      <label> # of dice</label>
+      <input type="number" id="diceInput" class="diceinput" value="1" min="1" />
+      <button class="dice-button" onclick="rollDice()">Roll dice</button>
+      <br /><br />
+      <div id="diceResult" style="font-size: 1.3rem"></div>
+      <div id="diceImages"></div>
+    </div>
+    <div class="part11">
+      <h1 id="h11"></h1>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

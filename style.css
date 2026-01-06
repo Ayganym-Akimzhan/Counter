@@ -1,0 +1,258 @@
+body {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+hr {
+  width: 100%;
+}
+.part3 {
+  display: block;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 4.8rem;
+  gap: 30px;
+}
+.buttons {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+.btnagain {
+  width: 65px;
+  height: 60px;
+  background-color: aliceblue;
+  border-radius: 50%;
+}
+.btnagain:hover {
+  background-color: rgb(218, 239, 247);
+}
+.again {
+  width: 100%;
+  height: 100%;
+}
+.btn- {
+  font-size: 3rem;
+  border-radius: 50%;
+  width: 75px;
+  height: 75px;
+  background-color: darkred;
+  color: white;
+  transition: background-color 0.1s;
+}
+.btn-:hover {
+  background-color: rgb(183, 76, 76);
+}
+.btnplus {
+  font-size: 3rem;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background-color: darkgreen;
+  color: white;
+  transition: background-color 0.1s;
+}
+
+.btnplus:hover {
+  background-color: rgb(76, 183, 83);
+}
+.buttonn {
+  text-align: center;
+  font-size: 1.5rem;
+  color: white;
+  border-radius: 20px;
+  width: 260px;
+  height: 70px;
+  background-color: blueviolet;
+}
+.buttonn:hover {
+  transition: background-color 0.2s;
+
+  background-color: rgba(137, 43, 226, 0.656);
+}
+.randomnum {
+  font-size: 40px;
+  font-family: sans-serif;
+}
+.part4 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.labels {
+  display: flex;
+  gap: 30px;
+}
+.part5 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 30px;
+  justify-content: center;
+  align-items: center;
+}
+.ageinput {
+  height: 35px;
+  width: 250px;
+  font-size: 15px;
+  background-color: rgb(174, 221, 221);
+}
+.submit {
+  background-color: rgb(189, 207, 216);
+  font-size: 1rem;
+  border-radius: 13px;
+  width: 120px;
+  height: 40px;
+  transition: 0.5s;
+}
+.submit:hover {
+  width: 125px;
+  height: 45px;
+  font-size: 1rem;
+  background-color: rgb(30, 30, 123);
+  color: white;
+}
+.part6 {
+  font-size: 1.5rem;
+  font-family: Verdana;
+}
+.radios {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+.result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.part7 {
+  font-size: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.wea {
+  height: 30px;
+  width: 230px;
+  font-size: 15px;
+  border-radius: 15px;
+  background-color: rgb(244, 229, 96);
+}
+.weat {
+  background-color: rgb(128, 238, 128);
+  font-size: 1rem;
+  border-radius: 13px;
+  width: 120px;
+  height: 40px;
+  transition: 0.5s;
+}
+.weat:hover {
+  background-color: rgb(33, 65, 33);
+}
+.login {
+  background-color: pink;
+  font-size: 1.8rem;
+  border-radius: 18px;
+  width: 350px;
+  height: 60px;
+  transition: 0.5s;
+}
+.login:hover {
+  background-color: palevioletred;
+}
+.guess_button {
+  background-color: rgb(255, 213, 0);
+  font-size: 1.8rem;
+  border-radius: 18px;
+  width: 350px;
+  height: 60px;
+  transition: 0.5s;
+}
+.guess_button:hover {
+  background-color: rgb(125, 117, 15);
+}
+
+.part9 {
+  font-family: Arial, sans-serif;
+  background-color: rgb(255, 255, 255);
+}
+.h1_temp {
+  color: rgb(48, 176, 211);
+}
+form {
+  background-color: aliceblue;
+  text-align: center;
+  max-width: 350px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px black;
+}
+.zero {
+  font-size: 1.1rem;
+  text-align: center;
+  height: 30px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.a {
+  font-size: 1.2em;
+  font-weight: 600;
+}
+#BUTTON {
+  background-color: chocolate;
+  padding: 10px 25px;
+  border: 2px solid black;
+  font-size: 1.1rem;
+  color: antiquewhite;
+  border-radius: 8px;
+}
+#BUTTON:hover {
+  background-color: rgb(154, 78, 24);
+}
+.part10 {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.dice-button {
+  font-size: 1.3rem;
+  height: 40px;
+  width: 100px;
+  background-color: rgb(32, 124, 143);
+  border: none;
+  border-radius: 7px;
+}
+.dice-button:hover {
+  background-color: rgb(47, 156, 178);
+}
+.dice-button:active{
+  background-color: rgba(74, 191, 214, 0.83);
+
+}
+.diceinput {
+  font-size: 1.4rem;
+  font-weight: bold;
+  width: 150px;
+  text-align: center;
+}
+#diceResult {
+  margin: 25px;
+}
+#diceImages img{
+  width: 150px;
+  margin: 5px;
+  border-radius: 25px;
+}
